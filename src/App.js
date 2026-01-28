@@ -6,7 +6,7 @@ export default function App() {
 
   const handleClick = () => {
     setCount((prev) => prev + 1);
-    console.log("Before Rendering: ", count);
+    console.log("Before Rendering:", count);
   };
 
   useEffect(() => {
